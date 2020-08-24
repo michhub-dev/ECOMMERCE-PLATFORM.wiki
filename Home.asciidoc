@@ -1,16 +1,25 @@
 Welcome to the ECOMMERCE-PLATFORM wiki!
 
 const name = document.querySelector("#name")
+
 const email = document.querySelector("#email")
+
 const password = document.querySelector("pwd")
+
 const cpassword = document.querySelector("#cpwd")
+
 const form = document.querySelector("#form")
+
 const errorElement =document.querySelector("#error")
 
 
+
 form.addEventListener("submit", (e) =>{
+
   let messages = []
+
   if (name.value === '' || name.value == null){
+
     messages.push('name is required')
   }
 
