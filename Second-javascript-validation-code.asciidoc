@@ -1,0 +1,18 @@
+# js code
+function submit(){
+
+ fullName = document.getElementById("#name").value;
+
+ email = document.getElementById("#email").value;
+
+ password = document.getElementById("#pwd").value;
+
+ cpassword = document.getElementById("#cpwd").value;
+
+
+
+if (password != cpassword) {
+
+     alert("password not match")
+  
+}
