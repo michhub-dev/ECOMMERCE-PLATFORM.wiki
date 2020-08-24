@@ -1,4 +1,4 @@
-Welcome to the ECOMMERCE-PLATFORM wiki!
+#javascript validation code
 
 const name = document.querySelector("#name")
 
